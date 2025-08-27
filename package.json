@@ -1,0 +1,12 @@
+{
+  "name": "wb-app",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "npm run build:frontend && npm run build:exe",
+    "build:frontend": "cd frontend && npm ci && npm run build",
+    "build:exe": "npx pkg ./backend/index.cjs --targets node18-win-x64 --output dist/wb-app.exe --public"
+  },
+  "devDependencies": {
+    "pkg": "^5.8.1"
+  }
+}
